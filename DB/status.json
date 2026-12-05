@@ -200,14 +200,8 @@
         },
         {
             "name": "Zhyllan Fyllah",
-            "status": false,
+            "status": true,
             "suspend_reason": "",
-            "profile": "https://www.github.com/Jirankun.png"
-        },
-        {
-            "name": "Admin",
-            "status": false,
-            "suspend_reason": "akun admin",
             "profile": "https://www.github.com/Jirankun.png"
         }
     ]
